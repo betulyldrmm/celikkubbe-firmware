@@ -82,18 +82,4 @@ F,<panSteps>,<tiltSteps>,<current_mA>,<err>,<state>*<XOR>
 
 ---
 
-## GÜVENLİK UYARISI
 
-80W lazer ciddi göz ve yanık tehlikesidir. Yazılım testlerini **lazer fiziksel olarak takılı değilken** (çıkışı LED/osiloskopla izleyerek) yapın. Gerçek lazerle test sırasında herkes lazer gözlüğü taksın, ışın yolu kapalı olsun, donanımsal acil stop erişilebilir olsun.
-
----
-
-## Ekiple netleştirilecek (kodda varsayımlar)
-
-Bu kod şu varsayımlarla yazıldı; ekiple teyit edip gerekirse `config.h`/`Motor.cpp`'de değiştirin:
-
-1. **PID Jetson'da koşuyor** → `M` mesajı **mutlak hedef adım** taşır (Pico sadece uygular). PID Pico'da olacaksa `Motor` modülüne PID eklenir.
-2. `steps_x/steps_y` **mutlak** konum. Göreli (jog) isterseniz yorum satırında belirtildi, kolayca değişir.
-3. Enkoder A/B Pico'ya geliyor (`ENCODER_USED true`). Sürücü kapalı çevrimi kendi yapıyorsa `false` yapın.
-4. `STEPS_PER_DEG` değerleri örnek — kendi dişli oranınıza göre ölçüp girin.
-5. Homing: limit switch yoksa açılış konumu sıfır kabul edilir (`HOMING_SWITCH_USED`).
