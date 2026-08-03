@@ -1,0 +1,29 @@
+# --- Arduino / PlatformIO derleme ciktilari ---
+build/
+.build/
+*.elf
+*.uf2
+*.bin
+*.hex
+*.o
+*.a
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# --- Gecici / kontrol dosyalari ---
+_check/
+*.tmp
+*.log
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- Editor / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
